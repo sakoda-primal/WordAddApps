@@ -149,7 +149,7 @@ else:
 
 with st.form(f"word_form_{st.session_state.form_key}"):
     new_word = st.text_input("用語")
-    selected_category = st.selectbox("種別", all_categories + ["+新規入力"])
+    selected_category = st.selectbox("種別", options, index=default_index)
     new_category = ""
 
     if selected_category == "+新規入力":
