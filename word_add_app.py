@@ -70,8 +70,7 @@ def add_word_to_notion(word, category):
             parent={"data_source_id":source_id},
             properties={
                 "用語":{"title": [{"text": {"content": word}}]},
-                "種別": {"multi_select": [{"name": category}]},
-                "数値": {"number": 0}
+                "種別": {"multi_select": [{"name": category}]}
             }
         )
         return True
